@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Doors Eat Thoughts</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2212%22 fill=%22%231E2756%22/><circle cx=%2232%22 cy=%2228%22 r=%2216%22 fill=%22%23F8F3EC%22/><rect x=%2220%22 y=%2240%22 width=%2224%22 height=%2218%22 fill=%22%23F8F3EC%22/></svg>">
+<meta name="claude:search" content="A zooming, Prezi-style presentation about the doorway effect, déjà vu, false memories and why cringe sticks. Click or use arrow keys to fly through a surreal twilight dream apartment, room by room.">
+<style>
+:root{color-scheme:dark;--peach:#F6B0A4;--lav:#B6A6E8;--peri:#8BA7F5;--cob:#1E2756;--cream:#F8F3EC;--pearl:#E8F6FF;
+--serif:"Cormorant Garamond",Georgia,serif;--mono:"Courier Prime",monospace;--sans:"Nunito Sans",system-ui,sans-serif}
+html,body{height:100%;margin:0;overflow:hidden;background:#1E2756;color:var(--cream);font-family:var(--sans)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+#view{position:fixed;inset:0;overflow:hidden;cursor:pointer;touch-action:none;background:linear-gradient(180deg,#1E2756 0%,#4a4a8f 45%,#B6A6E8 75%,#F6B0A4 100%)}
+#world{position:absolute;left:0;top:0;width:0;height:0;transform-origin:0 0}
+</style></head><body>
+<style>
+.room{position:absolute;width:1200px;height:800px;margin:-400px 0 0 -600px;border-radius:600px 600px 40px 40px/260px 260px 40px 40px;overflow:hidden;box-shadow:0 0 0 6px rgba(232,246,255,.55),-7px 0 30px rgba(246,176,164,.7),7px 0 30px rgba(139,167,245,.7),0 40px 120px rgba(10,12,40,.55)}
+.room::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 12% 80%,rgba(232,246,255,.28) 0 40px,transparent 75px),radial-gradient(circle at 88% 26%,rgba(246,176,164,.3) 0 30px,transparent 60px),radial-gradient(circle at 70% 90%,rgba(182,166,232,.35) 0 60px,transparent 110px)}
+h1,h2{font-family:var(--serif);margin:0;font-weight:700;line-height:1.02;text-wrap:balance;text-shadow:-2px 0 rgba(246,176,164,.55),2px 0 rgba(139,167,245,.55),0 0 28px rgba(232,246,255,.35)}
+h2{font-size:64px;position:absolute;left:80px;right:80px;top:100px;text-align:center}
+h2 em,h1 em{font-weight:500}
+.lines{position:absolute;z-index:2;left:70px;top:290px;width:560px;font-size:30px;line-height:1.35}
+.lines p{margin:0 0 26px}
+.log{font-family:var(--mono);font-size:21px;color:var(--pearl);background:rgba(30,39,86,.78);padding:8px 14px;border-radius:6px;display:inline-block}
+.tag{position:absolute;z-index:2;font-family:var(--mono);font-size:19px;padding:5px 12px;border:1px dashed rgba(232,246,255,.8);border-radius:20px;color:var(--pearl);background:rgba(30,39,86,.6);animation:bob 7s ease-in-out infinite}
+.r{opacity:0;filter:blur(9px);transform:translateY(22px);transition:opacity 1.3s,filter 1.3s,transform 1.3s}
+.in .r{opacity:1;filter:none;transform:none}
+.art{position:absolute}
+.pola{position:absolute;z-index:2;background:var(--cream);color:var(--cob);padding:14px 14px 18px;width:230px;box-shadow:0 14px 40px rgba(10,12,40,.45);font-family:var(--mono);font-size:19px;text-align:center}
+.pola i{display:block;height:150px;margin-bottom:12px;filter:blur(2px)}
+.slip{transition:opacity 3s,transform 3s,filter 3s}
+.slipped .slip{opacity:.18;filter:blur(5px);transform:translate(70px,50px) rotate(14deg)}
+.curtain{position:absolute;top:0;bottom:0;width:110px;background:repeating-linear-gradient(90deg,rgba(232,246,255,.22) 0 12px,rgba(232,246,255,.03) 12px 30px);animation:sway 9s ease-in-out infinite alternate;transform-origin:top}
+.door{position:absolute;border-radius:120px 120px 6px 6px;background:radial-gradient(ellipse at 50% 60%,#fff,#F8F3EC 30%,#F6B0A4 70%,#B6A6E8);box-shadow:0 0 50px 14px rgba(232,246,255,.6)}
+@keyframes bob{50%{translate:0 -12px}}
+@keyframes sway{to{transform:skewX(5deg)}}
+</style>
+<div id="view"><div id="world">
+
+<style>
+.cover{text-align:center;background:radial-gradient(ellipse at 50% 75%,rgba(246,176,164,.75),transparent 55%),linear-gradient(#232e66,#6b62ad 70%,#B6A6E8)}
+.cover h1{font-size:118px;position:absolute;left:0;right:0;top:110px;rotate:-2.5deg}
+.cover .sub{position:absolute;left:150px;right:150px;top:360px;font:italic 500 40px/1.2 var(--serif)}
+.cover .sub{animation:fog 3s .6s both}@keyframes fog{from{opacity:0;filter:blur(10px)}}
+.key{left:540px;top:480px;width:120px;height:190px}
+.cover .log{position:absolute;left:0;right:0;margin:auto;width:max-content;top:700px}
+</style>
+<section class="room cover" id="s0"><div class="curtain" style="left:20px"></div><div class="curtain" style="right:20px"></div>
+<h1>DOORS EAT<br>THOUGHTS</h1><div class="sub">A Woozy Tour of Why Your Brain Ghosts You Mid-Hallway</div>
+<svg class="art key" viewBox="0 0 120 190" aria-hidden="true"><path d="M60 8a52 52 0 0 1 24 98l20 78H16l20-78A52 52 0 0 1 60 8z" fill="#F8F3EC" stroke="#E8F6FF" stroke-width="6" style="filter:drop-shadow(0 0 18px #E8F6FF)"/></svg>
+<div class="log">ENTER (IF YOU REMEMBER WHY)</div></section>
+
+<style>
+.hall{background:radial-gradient(circle at 75% 60%,#fbd9cf,transparent 45%),linear-gradient(#c9817f,#F6B0A4 55%,#d99a9d)}
+.hall h2,.hall .lines{color:var(--cob);text-shadow:none}
+.fridge{left:820px;top:240px}
+</style>
+<section class="room hall" id="s1"><h2>You opened the fridge. <em>Why?</em></h2>
+<div class="lines"><p class="r">A doorway can act as an <b>“event boundary.”</b></p><p class="r">Your brain may file away the last room’s tab to make space for this one.</p><p class="r"><span class="log">PREVIOUS THOUGHT: ERASED BY DOOR</span></p></div>
+<svg class="art fridge" width="300" height="490" viewBox="0 0 300 490" aria-hidden="true"><rect x="10" y="10" width="190" height="470" rx="18" fill="#fffbe8" style="filter:drop-shadow(0 0 30px #fff3c4)"/><path d="M200 10L290 50V450L200 480Z" fill="#8BA7F5"/><path d="M20 130H190M20 250H190M20 370H190" stroke="#8BA7F5" stroke-width="6"/><circle cx="70" cy="222" r="24" fill="#F6B0A4"/><rect x="120" y="70" width="34" height="58" rx="9" fill="#B6A6E8"/></svg>
+<div class="pola slip" style="left:600px;top:500px;rotate:-7deg"><i style="background:linear-gradient(135deg,#8BA7F5,#B6A6E8)"></i>I came in here for…</div>
+<div class="tag" style="left:90px;top:700px">Tab Closed Automatically</div></section>
+<style>.twin{background:linear-gradient(160deg,#8d7cc9,#B6A6E8 50%,#7c78bd);}.twin h2,.twin .lines{color:var(--cob);text-shadow:0 0 18px rgba(248,243,236,.7)}</style><section class="room twin" id="s2"><svg class="art" style="left:640px;top:380px" width="520" height="420" viewBox="0 0 520 420" aria-hidden="true"><path d="M0 420V360H70V300H140V240H210V180H280V120H350V60H420V0H520V60H450V120H380V180H310V240H240V300H170V360H100V420Z" fill="#E8F6FF" opacity=".35"/></svg><h2>Living room. <em>Totally new.</em></h2>
+<div class="lines"><p class="r">You have never been here before.</p><p class="r"><span class="log">MEMORY_ID: COUCH_01 // UNVERIFIED</span></p></div>
+<svg class="art" style="left:830px;top:240px" width="300" height="420" viewBox="0 0 300 420" aria-hidden="true"><rect x="40" y="20" width="190" height="380" rx="14" fill="#F8F3EC" opacity=".3"/><path d="M230 20L285 55V370L230 400Z" fill="#8BA7F5" opacity=".6"/><rect x="0" y="300" width="250" height="80" rx="30" fill="#1E2756"/><rect x="20" y="260" width="210" height="70" rx="30" fill="#353f7a"/></svg>
+<div class="tag" style="left:90px;top:700px">Signal Stable (For Now)</div></section><section class="room twin" id="s3"><svg class="art" style="left:640px;top:380px" width="520" height="420" viewBox="0 0 520 420" aria-hidden="true"><path d="M0 420V360H70V300H140V240H210V180H280V120H350V60H420V0H520V60H450V120H380V180H310V240H240V300H170V360H100V420Z" fill="#E8F6FF" opacity=".35"/></svg><h2>Wait… <em>this room again?</em></h2>
+<div class="lines"><p class="r">Déjà vu: something feels familiar, and you also know it shouldn’t.</p><p class="r">One leading idea: a similar layout trips your familiarity signal before you can place it.</p><p class="r"><span class="log">BUFFER GLITCH: USUALLY HARMLESS</span></p></div>
+<svg class="art" style="left:830px;top:240px" width="300" height="420" viewBox="0 0 300 420" aria-hidden="true"><rect x="40" y="20" width="190" height="380" rx="14" fill="#F8F3EC" opacity=".3"/><path d="M230 20L285 55V370L230 400Z" fill="#8BA7F5" opacity=".6"/><rect x="0" y="300" width="250" height="80" rx="30" fill="#1E2756"/><rect x="20" y="260" width="210" height="70" rx="30" fill="#353f7a"/></svg>
+<div class="tag" style="left:90px;top:700px">Haven’t We Seen This Frame?</div></section>
+<style>.gal{background:linear-gradient(#2b356f,#5a67b4 60%,#8BA7F5)}.gal .lines{left:200px;width:800px;top:200px;text-align:center}.gal .lines p{margin-bottom:12px}</style>
+<section class="room gal" id="s4"><h2 style="top:80px">DEFINITELY HAPPENED <em>(?)</em></h2>
+<div class="lines"><p class="r">Memory is not a video recording.</p><p class="r">It’s a collage, and it can be re-edited every time you open it.</p></div>
+<div class="pola r " style="left:90px;top:455px;rotate:-8deg;width:190px"><i style="background:linear-gradient(#F6B0A4,#B6A6E8);height:110px"></i>real fragment</div><div class="pola r " style="left:365px;top:500px;rotate:5deg;width:190px"><i style="background:radial-gradient(#F8F3EC,#8BA7F5);height:110px"></i>a movie</div><div class="pola r slip" style="left:640px;top:460px;rotate:-4deg;width:190px"><i style="background:linear-gradient(45deg,#B6A6E8,#E8F6FF);height:110px"></i>Aunt’s story</div><div class="pola r " style="left:915px;top:505px;rotate:9deg;width:190px"><i style="background:conic-gradient(#F6B0A4,#8BA7F5,#B6A6E8,#F6B0A4);height:110px"></i>pure imagination</div>
+<div class="tag" style="left:860px;top:360px">Memory Stability: 14%</div></section>
+
+<style>.attic{background:radial-gradient(ellipse at 74% 62%,rgba(232,246,255,.45),transparent 26%),linear-gradient(#10163a,#1E2756 60%,#2c3670)}
+.beam{left:690px;top:0;width:420px;height:560px;background:linear-gradient(rgba(139,167,245,.7),rgba(246,176,164,.12));clip-path:polygon(42% 0,58% 0,100% 100%,0 100%)}
+.note{position:absolute;left:835px;top:470px;width:125px;padding:14px 10px;background:#F6B0A4;color:#1E2756;font:700 16px/1.25 var(--mono);text-align:center;rotate:4deg;box-shadow:0 0 40px #F6B0A4}
+.cloud{position:absolute;left:520px;top:610px;width:400px;text-align:center;padding:28px 20px;border-radius:50%;background:rgba(232,246,255,.85);color:#1E2756;font:19px var(--mono)}
+.gone .cloud{animation:poof 4s 2.6s forwards}@keyframes poof{to{opacity:.12;filter:blur(8px);transform:translateY(-30px) scale(1.15)}}</style>
+<section class="room attic" id="s5"><h2>Archived forever, <em>in 4K</em></h2>
+<div class="lines"><p class="r">Emotion tags a memory. Your amygdala helps pin the intense, mortifying ones.</p><p class="r">Routine errands get no such spotlight.</p><p class="r"><span class="log">CHECK BACK IN 2016</span></p></div>
+<div class="art beam"></div><div class="note">Called the teacher “Mom” in 2016.</div>
+<div class="cloud">What I walked into the kitchen for 3 seconds ago</div></section>
+
+<style>.bed{background:radial-gradient(circle at 85% 20%,#F8F3EC 0 55px,rgba(232,246,255,.35) 75px,transparent 200px),linear-gradient(#27316a,#6d68ae 65%,#c5a3c4)}
+.keys{position:absolute;left:75px;right:75px;top:290px;display:flex;gap:45px}
+.kt{flex:1;background:rgba(248,243,236,.93);color:#1E2756;border-radius:150px 150px 24px 24px;padding:36px 28px 40px;text-align:center;box-shadow:0 0 40px rgba(232,246,255,.6)}
+.kt::before{content:"";display:block;width:34px;height:34px;border-radius:50%;background:#6d68ae;margin:0 auto 22px}
+.kt b{display:block;font:700 40px/1.05 var(--serif);margin-bottom:16px}.kt span{font-size:25px;line-height:1.35}</style>
+<section class="room bed" id="s6"><h2>How to stop <em>the glitches</em></h2>
+<div class="keys"><div class="kt r"><b>Carry the Cue</b><span>Hold the item, or picture it, before you cross the doorway.</span></div>
+<div class="kt r"><b>Mental Rewind</b><span>Walk back, or imagine the last room. Context can bring the tab back.</span></div>
+<div class="kt r"><b>Name It Out Loud</b><span>One quick word, “scissors,” gives the thought a second hook.</span></div></div>
+<div class="tag" style="left:470px;top:700px">Unfinished Bedroom. Unfinished Thought.</div></section>
+
+</div></div>
+<style>
+#veil{position:fixed;inset:0;pointer-events:none;opacity:0;background:radial-gradient(circle,#fff,#E8F6FF 30%,#B6A6E8)}
+#grain{position:fixed;inset:-50%;pointer-events:none;opacity:.09;mix-blend-mode:overlay}
+#whisper{position:fixed;left:16px;right:16px;top:5%;text-align:center;pointer-events:none;opacity:0;transition:opacity 2s}
+#whisper h2{position:static;font-size:clamp(30px,5vw,58px)}#whisper p{font:italic 500 clamp(18px,2.4vw,28px)/1.25 var(--serif);margin:8px auto;max-width:640px;background:rgba(30,39,86,.8);border-radius:30px;padding:8px 20px}
+#whisper.on{opacity:1}
+nav{position:fixed;left:0;right:0;bottom:12px;display:flex;justify-content:center;align-items:center;gap:14px;font:15px var(--mono)}
+nav button{font:inherit;color:#F8F3EC;background:rgba(30,39,86,.85);border:1px solid #E8F6FF;border-radius:30px;padding:9px 18px;cursor:pointer}
+nav button:focus-visible{outline:3px solid #F6B0A4}
+#count{background:rgba(30,39,86,.85);padding:6px 10px;border-radius:12px}
+</style>
+<svg id="grain" aria-hidden="true"><filter id="n"><feTurbulence baseFrequency=".8" numOctaves="2"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>
+<div id="veil"></div>
+<div id="whisper"><h2>DOORS EAT THOUGHTS…</h2><p>so tell someone you liked this before you leave.</p></div>
+<nav><button id="prev">‹ Back</button><span id="count"></span><button id="next">Next room ›</button></nav>
+<script>
+const $=i=>document.getElementById(i),world=$('world'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// room centres and tilt in world units; door = the glowing exit inside each room
+const P=[[0,0,0],[1900,-200,3],[3500,-1300,-7],[1800,-2400,7],[-200,-1900,-3],[-1900,-2900,4],[-2300,-900,-4]];
+P.forEach((p,n)=>{const q=P[(n+1)%7],dx=q[0]-p[0],dy=q[1]-p[1];
+ for(let k=1;k<9;k++){const t=document.createElement('div');t.style.cssText=`position:absolute;left:${p[0]+dx*k/9-90}px;top:${p[1]+dy*k/9}px;width:180px;height:38px;border-radius:8px;background:rgba(232,246,255,.32);box-shadow:0 0 40px rgba(232,246,255,.5);rotate:${k*4-18}deg`;world.prepend(t)}
+ const c=document.createElement('div');c.style.cssText=`position:absolute;left:${p[0]-850}px;top:${p[1]+170}px;width:1700px;height:520px;background:radial-gradient(closest-side,rgba(248,243,236,.5),transparent)`;world.prepend(c)});
+const rooms=P.map((p,i)=>{const e=$('s'+i);e.style.left=p[0]+'px';e.style.top=p[1]+'px';e.style.rotate=p[2]+'deg';return e});
+const doors={1:[1100,610],4:[1100,200],5:[90,660]};
+for(const i in doors){const d=document.createElement('div');d.className='door';d.style.cssText=`left:${doors[i][0]-35}px;top:${doors[i][1]-60}px;width:70px;height:120px`;rooms[i].appendChild(d)}
+let cam,i=0,run=0,timers=[];
+function view(n){const W=innerWidth,H=innerHeight;
+ if(n===7)return{x:600,y:-1950,s:Math.min(W/7400,H/5200),r:0};
+ return{x:P[n][0],y:P[n][1],s:Math.min(W/1240,(H-70)/840),r:P[n][2]}}
+function draw(c){cam=c;world.style.transform=`translate(${innerWidth/2}px,${(innerHeight-40)/2}px) scale(${c.s}) rotate(${-c.r}deg) translate(${-c.x}px,${-c.y}px)`}
+function fly(to,ms,woozy,veil){const from=cam,id=run;return new Promise(done=>{if(still){draw(to);return done()}
+ const t0=performance.now();requestAnimationFrame(function step(t){if(id!==run)return;const k=Math.min(1,Math.max(0,(t-t0)/ms)),e=k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;
+ draw({x:from.x+(to.x-from.x)*e,y:from.y+(to.y-from.y)*e,s:from.s*Math.pow(to.s/from.s,e),r:from.r+(to.r-from.r)*e+Math.sin(k*Math.PI)*woozy});
+ if(veil)$('veil').style.opacity=veil(k);k<1?requestAnimationFrame(step):done()})})}
+// world position of a point inside room n
+function spot(n,px,py){const a=P[n][2]*Math.PI/180,x=px-600,y=py-400;return{x:P[n][0]+x*Math.cos(a)-y*Math.sin(a),y:P[n][1]+x*Math.sin(a)+y*Math.cos(a),r:P[n][2]}}
+const exits={0:[600,575],1:[1100,610],4:[1100,200],5:[90,660]};
+async function go(n){n=Math.max(0,Math.min(7,n));if(n===i&&cam)return;const prev=i;i=n;const id=++run;timers.forEach(clearTimeout);timers=[];
+ const later=(f,ms)=>timers.push(setTimeout(f,ms));
+ $('veil').style.opacity=0;$('whisper').classList.remove('on');$('count').textContent=n===7?'The whole house':n+' / 6';
+ $('next').textContent=n===7?'Start over ↺':n===6?'Zoom out ›':'Next room ›';$('prev').disabled=n===0;
+ const to=view(n);
+ if(n<7){rooms[n].classList.remove('in','slipped','gone')}
+ if(n===7){rooms.forEach(r=>r.classList.add('in'));await fly(to,6500,4)}
+ else if(n===prev+1&&exits[prev]){const d=spot(prev,...exits[prev]);
+  await fly({...d,s:view(prev).s*9},1300,0,k=>Math.max(0,k*2.5-1.5));if(id!==run)return;
+  draw({...to,s:to.s*.3,r:to.r-12});await fly(to,1700,0,k=>Math.max(0,1-k*2.2))}
+ else await fly(to,n===3&&prev===2?900:2400,n===2||n===4?9:4);
+ if(id!==run||n>6){if(id===run)$('whisper').classList.add('on');return}
+ // deja vu double take
+ if(n===3&&prev===2){const close={...to,s:to.s*1.3},back={...to,s:to.s*.85};
+  await fly(close,600,0);await fly(back,500,0);await fly(close,600,0);await fly(to,900,0);if(id!==run)return}
+ const room=rooms[n];room.classList.add('in');
+ room.querySelectorAll('.r').forEach((e,k)=>e.style.transitionDelay=k*.8+'s');
+ if(n===1||n===4)later(()=>room.classList.add('slipped'),6000);
+ if(n===5)room.classList.add('gone')}
+const next=()=>go(i===7?0:i+1),back=()=>go(i-1);
+$('next').onclick=next;$('prev').onclick=back;
+let sx=null;$('view').onpointerdown=e=>{sx=e.clientX};
+$('view').onpointerup=e=>{
+ if(sx===null||e.target.closest('nav')){sx=null;return}
+ const dx=e.clientX-sx;
+ if(dx>50)back();
+ else if(dx<-50||dx>-50)next();
+ sx=null
+};
+addEventListener('keydown',e=>{if(e.target.tagName==='BUTTON'&&(e.key===' '||e.key==='Enter'))return;
+ if(['ArrowRight','ArrowDown',' ','PageDown','Enter'].includes(e.key)){e.preventDefault();next()}
+ if(['ArrowLeft','ArrowUp','PageUp','Backspace'].includes(e.key)){e.preventDefault();back()}});
+addEventListener('resize',()=>{run++;$('veil').style.opacity=0;draw(view(i));if(i<7)rooms[i].classList.add('in')});
+draw(view(0));$('count').textContent='0 / 6';$('prev').disabled=true;
+</script></body></html>
